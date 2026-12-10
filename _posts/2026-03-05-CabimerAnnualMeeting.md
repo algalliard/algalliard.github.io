@@ -7,9 +7,9 @@ tags: Genética
 categories: MOMENTUM
 ---
 
-El workshop internacional anual de CABIMER se celebró entre los días 4 y 5 de Marzo de 2026, con un cartel de charlas relacionadas con los ámbitos de trabajo del centro centradas en genómica, transcriptómica y epigenómica. 
+El workshop internacional anual de CABIMER se celebró entre los días 4 y 5 de Marzo de 2026, con un cartel de charlas relacionadas con los ámbitos de trabajo del centro centradas en genómica, transcriptómica y epigenómica.
 
-En esta evento he participado con un póster sobre mi trabajo en la búsqueda de alteraciones mutacionales complejas como copy-number variants y variantes estructurales en datos de single-cell ATAC. 
+En esta evento he participado con un póster sobre mi trabajo en la búsqueda de alteraciones mutacionales complejas como copy-number variants y variantes estructurales en datos de single-cell ATAC.
 
 <div class="row justify-content-center">
   <div class="col-sm-8 mt-3 mt-md-0">

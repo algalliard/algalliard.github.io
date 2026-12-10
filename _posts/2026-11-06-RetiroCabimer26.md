@@ -11,7 +11,7 @@ El Retreat anual de CABIMER 2026 se celebró el día 5 de noviembre en las insta
 
 Durante el retiro, se presentaron los últimos resultados de investigación en biología molecular, medicina regenerativa y biomedicina, con sesiones de pósters y presentaciones orales que cubrieron las diversas líneas de investigación por parte de pre-doctorales e post-doctorales junior en el centro.
 
-En este evento he podido participar con una comunicación acerca de cómo modelizar artefactos en datos de secuenciación de baja covertura, como RNAseq total, para conseguir un variant calling limitado a regiones codificantes rápidamente de forma exploratoria en la charla titulada "Variant call of the deep". 
+En este evento he podido participar con una comunicación acerca de cómo modelizar artefactos en datos de secuenciación de baja covertura, como RNAseq total, para conseguir un variant calling limitado a regiones codificantes rápidamente de forma exploratoria en la charla titulada "Variant call of the deep".
 
 <div class="row justify-content-center">
   <div class="col-sm-8 mt-3 mt-md-0">

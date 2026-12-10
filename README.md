@@ -46,7 +46,7 @@ This portfolio website includes:
 
 ## Building and Running
 
-This website is built using the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme. To run locally:
+This website is built with Jekyll. To run it locally:
 
 ```bash
 # Clone the repository
@@ -54,6 +54,7 @@ git clone https://github.com/algalliard/algalliard.github.io.git
 
 # Install dependencies
 bundle install
+python -m pip install -r requirements.txt
 
 # Serve locally
 bundle exec jekyll serve
@@ -65,10 +66,10 @@ The site will be available at `http://localhost:4000`.
 
 For research inquiries, collaborations, or CV requests, please visit the [contact section](https://docs.google.com/forms/d/e/1FAIpQLSfk5lQ7sEvfgDHQMGi5MOreRsYtQVV9Bqxpug7yV2FQuLNI8Q/viewform?usp=sharing) on my website.
 
-## License
+## Credits and licensing
 
-The theme is available as open source under the terms of the [MIT License](https://github.com/alshedivat/al-folio/blob/main/LICENSE).
+This site uses the [al-folio Jekyll theme](https://github.com/alshedivat/al-folio), distributed under the MIT License. The upstream copyright and license notice are retained in this repository's [LICENSE](LICENSE) file.
 
-Originally, **al-folio** was based on the [\*folio theme](https://github.com/bogoli/-folio) (published by [Lia Bogoev](https://liabogoev.com) and under the MIT license). Since then, it got a full re-write of the styles and many additional cool features.
+al-folio is derived from the [\*folio theme](https://github.com/bogoli/-folio) by Lia Bogoev, also released under the MIT License.
 
-<p xmlns:cc="http://creativecommons.org/ns#" >This work is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-SA 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
+The portfolio's original content is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless otherwise noted.
