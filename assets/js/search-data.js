@@ -37,7 +37,51 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-retreat-cabimer-2025",
+        },{id: "post-retreat-cabimer-2026",
+        
+          title: "Retreat CABIMER 2026",
+        
+        description: "Post sobre el Retreat de CABIMER 2026",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/RetiroCabimer26/";
+          
+        },
+      },{id: "post-3º-asamblea-conexión-bcb-2026",
+        
+          title: "3º Asamblea Conexión BCB 2026",
+        
+        description: "Post sobre el meeting y workshop de la Conexión BCB en Madrid",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ConexionBCB26/";
+          
+        },
+      },{id: "post-cabimer-annual-meeting-and-workshop",
+        
+          title: "CABIMER Annual Meeting and Workshop",
+        
+        description: "Post sobre el meeting y workshop anual de CABIMER",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/CabimerAnnualMeeting/";
+          
+        },
+      },{id: "post-r2g2-meeting",
+        
+          title: "R2G2 Meeting",
+        
+        description: "Post sobre la reunión del consorcio R2G2",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/R2G2_meeting/";
+          
+        },
+      },{id: "post-retreat-cabimer-2025",
         
           title: "Retreat CABIMER 2025",
         
